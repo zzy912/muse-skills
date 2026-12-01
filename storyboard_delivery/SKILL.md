@@ -1,3 +1,8 @@
+---
+name: storyboard_delivery
+description: "Deliver a multi-shot storyboard as a validated JSON file with locked characters and scenes, reusing existing assets instead of regenerating them."
+---
+
 # Deliver storyboard JSON and visual assets
 
 ## Stop at the stage the user authorized
