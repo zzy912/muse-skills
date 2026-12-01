@@ -1,3 +1,8 @@
+---
+name: free_quota_registration
+description: "Register and claim free model quotas across many platforms in one run, verifying each offer in its console and handing over only the steps that need the user."
+---
+
 # Claim free model quotas across platforms
 
 ## Verify the offer in the console
