@@ -1,0 +1,23 @@
+name: free_quota_registration
+title: Claim free model quotas across platforms
+description: Register and claim free model quotas across many platforms in one run, verifying each offer in its console and handing over only the steps that need the user.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-61ba104f-1b9c-1514-5201-c81b7574725c
+  - message:74c8136e-4ee0-451b-8fc0-109bb59386aa
+  - message:assistant-msg-63bead82-4349-2a2c-7ee6-f0f363427ef2
+  - message:assistant-msg-445aa40f-4a6b-63eb-7d43-912a85e247a4
+  - message:assistant-msg-5ec2773f-e764-46c4-97a3-ebfaa8de4bea
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next multi-platform free-quota tasks, the agent completes registrations without repeated password prompts for saved logins, reports quota only after console verification, and hands over blocked human-verification steps after at most three failed attempts, with no repeat of the same error more than twice.
+    window_days: 30
+  needs_review: false
+  rationale: The 2026-11-12 eighteen-platform run shows one repeatable method with the same friction at several platforms. The pre-registration list named Gemini and Groq as permanently free, but console checks later showed Gemini restricted and Groq signup_blocked, and Mistral and SambaNova had no usable free key or balance. The user twice told the agent to fill logins itself after repeated secure-card password prompts, and the agent kept prompting per platform instead of trying Google one-click or saved logins first. The Bailian key was shown only once and needed an immediate save warning. Cloudflare human verification was retried six times and Groq signup was retried twice with the same error before handing over. Skill search found no existing skill for multi-platform free-quota registration, so a new narrow skill captures the verified method. The deterministic memory handoff-suppression candidate was rejected as a skill matter because it concerns objective trigger policy, not a reusable agent method.
+  review_after: 2026-12-12T14:44:15.823400+00:00
+  reviewed_at: 2026-11-12T14:44:15.823400+00:00
+  run_id: sirun_36ebe14c1d504b6982a160cd073600c9
