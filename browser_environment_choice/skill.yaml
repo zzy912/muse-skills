@@ -1,0 +1,27 @@
+name: browser_environment_choice
+title: Choose the browser environment before a login or verification task
+description: Pick the cloud browser or the user PC Chrome before a login or human verification task, so a flagged cloud IP does not burn repeated retries.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next login or human verification tasks, the agent diagnoses the message origin and the cloud IP state before the first retry, stops cloud retries after at most two identical bot or verification failures, parks a blocked task at the exact click, and never repeats the same browser entry question without a new diagnostic check.
+    window_days: 30
+  rationale: 'No skill covers choosing the browser environment: skill_search for browser environment and cloud versus PC Chrome returned no match, and free_quota_registration covers stopping after repeated errors and handing over human verification but not diagnosing message origin or treating repeated cloud bot failures as an IP flag. The evidence shows EaseMate failing Turnstile in three cloud environments, failing again when baba clicked it himself at 2026-11-24 11:23 CST, and failing in a fourth cloud environment (message:assistant-msg-97caa8ee), plus the X registration loop on 2026-11-24T06:29-06:44 repeatedly re-asking about the PC browser while messages arrived from a phone or web page (message:aadc970c, message:74b9d5b3, message:assistant-msg-b99f493b, message:assistant-msg-8e64c49f). A narrow environment-choice skill operationalizes the diagnosis the general routing instruction did not produce in practice. The Agnes connector gaps were not proposed because its connector.yaml carries no skill_improvement managed flag, so it is out of scope for this loop, and free_quota_registration is inside its measurement window until 2026-12-12 and was not re-proposed.'
+  evidence_handles:
+  - message:d8be308f
+  - message:4b898189
+  - message:assistant-msg-97caa8ee
+  - message:assistant-msg-8e64c49f
+  - message:assistant-msg-1f561326
+  - message:aadc970c
+  - message:74b9d5b3
+  - message:assistant-msg-b99f493b
+  - runtime-child:61825e57-8ce6-56cf-886b-82d720a0fa8d
+  needs_review: false
+  review_after: 2026-12-24T07:00:04.677738+00:00
+  reviewed_at: 2026-11-24T07:00:04.677738+00:00
+  run_id: sirun_1637bc770dfb430599e5acaf502085eb
