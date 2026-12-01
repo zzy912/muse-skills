@@ -1,0 +1,23 @@
+name: storyboard_delivery
+title: Deliver storyboard JSON and visual assets
+description: Deliver a multi-shot storyboard as a validated JSON file with locked characters and scenes, reusing existing assets instead of regenerating them.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-863ae46e-f06a-41ed-9b35-77636cf95916
+  - message:3c681d49
+  - message:d6b3bdf8
+  - message:assistant-msg-f71eeb6c-b8ad-e099-14a4-9aa3d44b5fe1
+  - message:assistant-msg-88dfa940-a45d-4d87-be35-53a2b3d0dc67
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the next storyboard and short drama tasks, the agent personally views every still before reporting it done, checks hands, face and text, names any failed shot instead of claiming a full set, checks each prompt for a named person, a body part anchored to its person and a camera verb that matches the shot design, and does not repeat a false complete-set claim.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-11-29 the agent reported 12 EP01 stills done with none failed and told the user shot 1 looked correct, and the user corrected it twice; a recheck found 3 of 12 bad (shot 1 hand from a furnace, shot 6 invented characters on bamboo slips, shot 9 pills like coloured candy). The same pass found 6 prompt defects of one kind, including a limp hand with no person and a pan where the shot design called for a slow push-in. The managed storyboard_delivery skill (revision 08d4bac605c4fa82b26d94bada8d5be331ecbb26d0a569e2828b07eb196570eb) covers stage gates, schema validation, locks and reuse but has no prompt check and no personal visual still check, and skill_search found no other skill covering either. Adding both checks to that skill addresses the exact failure. The Agnes and Muse S08 connector gaps were not proposed because their connector.yaml files carry no skill_improvement managed flag, so they are out of scope for this loop.
+  review_after: 2026-12-30T06:48:07.510535+00:00
+  reviewed_at: 2026-11-30T06:48:07.510535+00:00
+  run_id: sirun_73fa948347b248888b818d1a460c7c2a
