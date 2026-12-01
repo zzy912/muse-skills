@@ -1,3 +1,8 @@
+---
+name: browser_environment_choice
+description: "Pick the cloud browser or the user PC Chrome before a login or human verification task, so a flagged cloud IP does not burn repeated retries."
+---
+
 # Choose the browser environment before a login or verification task
 
 ## Diagnose the message origin first
