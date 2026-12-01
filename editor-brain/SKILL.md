@@ -1,3 +1,8 @@
+---
+name: editor-brain
+description: "editor-brain — 剪辑师大脑"
+---
+
 # editor-brain — 剪辑师大脑
 
 剪辑师的大脑：不是工具清单，是判断。做任何剪辑/视频工作前先读它，做完把学到的写回去。
